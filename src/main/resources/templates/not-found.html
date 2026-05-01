@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Not Found</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+<div class="page-bg"></div>
+<main class="container single-card">
+    <section class="card">
+        <p class="eyebrow">404</p>
+        <h1>Short Link Not Found</h1>
+        <p class="subtitle">No destination exists for code <strong th:text="${code}"></strong>.</p>
+        <a class="back-link" th:href="@{/}">Create a new short URL</a>
+    </section>
+</main>
+</body>
+</html>
